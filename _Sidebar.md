@@ -1,10 +1,10 @@
-1. [Introducción y Metas]
+1. [Introducción y Metas](https://github.com/Pharsat/Granny/wiki/Introducción-y-Meta)
 2. [Características Principales](https://github.com/Pharsat/Granny/wiki/Características-principales)
-3. Vista de requisitos
-4. Metas de calidad
-   1. Malla de atributos de calidad
-   2. Partes interesadas (Stakeholders)
-   3. Identificación de interesados
+3. [Vista de requisitos]
+4. [Metas de calidad]
+   1. [Malla de atributos de calidad
+   2. [Partes interesadas (Stakeholders)
+   3. [Identificación de interesados
 5. Restricciones de la Arquitectura
    1. Restricciones técnicas
    2. Restricciones Organizacionales
