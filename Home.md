@@ -1,1 +1,1 @@
-Welcome to the Granny wiki!
+Bienvenido a la wiki de Granny, aquí encontrara todo lo relacionado a el proyecto Granny para su evaluación.
