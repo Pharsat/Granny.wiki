@@ -4,7 +4,7 @@ Utilice la siguiente tabla de contenidos para navegar por la documentación
 
 1. [Introducción y Metas](https://github.com/Pharsat/Granny/wiki/Introducción-y-Meta)
 2. [Características Principales](https://github.com/Pharsat/Granny/wiki/Características-principales)
-3. [Vista de requisitos]
+3. [Vista de requisitos](https://github.com/Pharsat/Granny/wiki/Vista-de-Requisitos)
 4. [Metas de calidad]
    1. [Malla de atributos de calidad
    2. [Partes interesadas (Stakeholders)
