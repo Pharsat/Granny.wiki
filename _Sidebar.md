@@ -1,5 +1,5 @@
-1. Introducción y Metas
-2. Características Principales
+1. [Introducción y Metas]
+2. [Características Principales](https://github.com/Pharsat/Granny/wiki/Características-principales)
 3. Vista de requisitos
 4. Metas de calidad
    1. Malla de atributos de calidad
