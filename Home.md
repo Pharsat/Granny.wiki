@@ -32,3 +32,30 @@ Utilice la siguiente tabla de contenidos para navegar por la documentación
    4. C4 Nivel 3, API Registro, Caja negra
       1. Propósito
       2. Interfaces
+1. [Vista de Ejecución](https://github.com/Pharsat/Granny/wiki/Vista-de-Ejecución)
+   1. Validación de solicitudes
+   2. Consulta de un producto
+   3. Registro de un producto
+1. [Vista de Despliegue](https://github.com/Pharsat/Granny/wiki/Vista-de-Despliegue)
+   1. Nodos de despliegue y artefactos
+1. [Conceptos Transversales (Cross-cutting)](https://github.com/Pharsat/Granny/wiki/Conceptos-Transversales-(Cross-cutting))
+   1. Modelo de dominio
+      1. Tablas
+      2. Domain Model
+   2. Métodos importantes para el negocio
+   2. Persistencia
+   2. Interfaz de usuario
+   2. Optimización de JavaScript y CSS
+   2. Procesamiento de transacciones
+   2. Manejo de sesión
+   2. Seguridad
+   2. Seguridad física
+   2. Comunicaciones e integración
+   2. Verificaciones de plausibilidad y validez
+   2. Manejo de excepción
+   2. Configuraciones
+   2. Internacionalización
+   2. Migración
+   2. Capacidad de pruebas
+   2. Gestión de construcción
+
