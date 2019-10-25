@@ -3,20 +3,32 @@ Bienvenido a la wiki de Granny, aquí encontrara todo lo relacionado a el proyec
 Utilice la siguiente tabla de contenidos para navegar por la documentación
 
 1. [Introducción y Metas](https://github.com/Pharsat/Granny/wiki/Introducción-y-Meta)
-2. [Características Principales](https://github.com/Pharsat/Granny/wiki/Características-principales)
-3. [Vista de requisitos](https://github.com/Pharsat/Granny/wiki/Vista-de-Requisitos)
-4. [Metas de calidad]
-   1. [Malla de atributos de calidad
-   2. [Partes interesadas (Stakeholders)
-   3. [Identificación de interesados
-5. Restricciones de la Arquitectura
+1. [Características Principales](https://github.com/Pharsat/Granny/wiki/Características-principales)
+1. [Vista de requisitos](https://github.com/Pharsat/Granny/wiki/Vista-de-Requisitos)
+1. [Metas de calidad](https://github.com/Pharsat/Granny/wiki/Metas-de-Calidad)
+   1. Malla de atributos de calidad
+1. [Partes interesadas (Stakeholders)](https://github.com/Pharsat/Granny/wiki/Partes-interesadas-(Stakeholders))
+   1. Identificación de interesados
+1. [Restricciones de la Arquitectura](https://github.com/Pharsat/Granny/wiki/Restricciones-de-la-Arquitectura)
    1. Restricciones técnicas
    2. Restricciones Organizacionales
    3. Convenciones
-5. Alcance y Contexto del Sistema
+1. [Alcance y Contexto del Sistema](https://github.com/Pharsat/Granny/wiki/Alcance-y-Contexto-del-Sistema)
    1. C4 Nivel 1, Contexto del negocio
    2. C4 Nivel 2, Contexto técnico
       1. Backend (API seguridad)
       2. Backend (API consulta)
       3. Backend (API registro)
       4. Frontend (Mobile App)
+1. [Estrategia de solución](https://github.com/Pharsat/Granny/wiki/Estrategia-de-solución)
+1. [Vista de Bloques](https://github.com/Pharsat/Granny/wiki/Vista-de-Bloques)
+   1. Sistema General de Caja Blanca
+   2. C4 Nivel 3, API Seguridad, Caja negra
+      1. Propósito
+      2. Interfaces
+   3. C4 Nivel 3, API Consulta, Caja negra
+      1. Propósito
+      2. Interfaces
+   4. C4 Nivel 3, API Registro, Caja negra
+      1. Propósito
+      2. Interfaces
