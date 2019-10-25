@@ -1,0 +1,7 @@
+| Requisito funcional  | Contenido |
+| ---| --- |
+| 1  | Obtener la ubicación de un producto determinado con el precio más bajo.<br/><br/>Yo como usuario necesito encontrar la ubicación de un producto con el precio más bajo en el mercado de acuerdo a la ciudad en la que me encuentro para poder comprarlo.|
+| 2  | Capturar el precio de un producto determinado y vincularlo a la ubicación del comercio donde fue encontrado.<br/><br/>Yo como usuario necesito poder registrar precios de productos para guardar mis descubrimientos en los comercios donde habitualmente compro.  |
+| 3 | Obtener la lista de productos con el precio más bajo en una ubicación determinada.<br/><br/>Yo como usuario necesito poder obtener la lista de los productos con el precio de mercado en un comercio específico para poder sacar la mayor ventaja económica al momento de realizar mis compras.  |
+| 4| Usar el número del código de barras de un producto para identificarlo de manera única en el sistema entre todos los comercios.<br/><br/>Yo como usuario quiero usar el número del código de barras de un producto para identificarlo de las demás versiones de ese producto.  |
+| 5| Leer el código de barras de un producto determinado usando la cámara del dispositivo móvil.<br/><br/>Yo como usuario quiero usar la cámara de mi celular para leer el código de barras de un producto ya que es mucho más práctico que tratar de leer y digitar un número muy largo para ingresarlo en el sistema. |
