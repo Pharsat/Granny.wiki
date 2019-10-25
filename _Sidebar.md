@@ -1,0 +1,19 @@
+1. Introducción y Metas
+2. Características Principales
+3. Vista de requisitos
+4. Metas de calidad
+   1. Malla de atributos de calidad
+   2. Partes interesadas (Stakeholders)
+   3. Identificación de interesados
+5. Restricciones de la Arquitectura
+   1. Restricciones técnicas
+   2. Restricciones Organizacionales
+   3. Convenciones
+5. Alcance y Contexto del Sistema
+   1. C4 Nivel 1, Contexto del negocio
+   2. C4 Nivel 2, Contexto técnico
+      1. Backend (API seguridad)
+      2. Backend (API consulta)
+      3. Backend (API registro)
+      4. Frontend (Mobile App)
+
