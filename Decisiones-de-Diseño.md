@@ -2,12 +2,12 @@
 ## Problema
 Granny requiere del registro de un código único de producto con el que vienen todos los productos registrados en Colombia para almacenar la información en el sistema, este código se debe escanear a través de un lector de código de barras ya que resulta engorroso que el usuario lo digite de manera manual, el scanner digital del código debe aportar a la experiencia de usuario.
 ## Restricciones
-•	El hardware se debe limitar solo al disponible por el dispositivo móvil.
-•	La funcionalidad debe operar para los sistemas operativos Android & IOs
+* El hardware se debe limitar solo al disponible por el dispositivo móvil.
+* La funcionalidad debe operar para los sistemas operativos Android & IOs
 ## Supuestos
-•	Todos los dispositivos modernos incluyen una cámara funcional.
-•	El usuario asimila que para escanear el código debe usar su cámara web.
-•	Las condiciones inherentes a la aplicación tales como el estado de iluminación o la calidad del código de barras no son relevantes.
+* Todos los dispositivos modernos incluyen una cámara funcional.
+* El usuario asimila que para escanear el código debe usar su cámara web.
+* Las condiciones inherentes a la aplicación tales como el estado de iluminación o la calidad del código de barras no son relevantes.
 ## Alternativas consideradas
 ## Decisión
 Se decide usar phonegap-plugin-barcodescanner proveído por el framework Ionic, ya que puede corrrer en las plataformas requeridas con un muy buen margen de compactibilidad entre las versiones de los distintos sistemas operativos. Ademas de ser el recomendado por la comunidad
