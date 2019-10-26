@@ -1,4 +1,4 @@
-[Contenido Completo](https://github.com/Pharsat/Granny/wiki)ç
+[Contenido Completo](https://github.com/Pharsat/Granny/wiki)
 
 1. [Introducción y Metas](https://github.com/Pharsat/Granny/wiki/Introducción-y-Meta)
 1. [Características Principales](https://github.com/Pharsat/Granny/wiki/Características-principales)
