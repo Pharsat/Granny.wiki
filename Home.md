@@ -77,5 +77,8 @@ Utilice la siguiente tabla de contenidos para navegar por la documentación
       3. Supuestos
       3. Alternativas consideradas
       3. Decisión
-
-
+1. [Requerimientos de Calidad](https://github.com/Pharsat/Granny/wiki/Requerimientos-de-Calidad)
+   2. Árbol de Calidad
+   2. Escenarios de calidad
+1. [Riesgos y deuda técnica](https://github.com/Pharsat/Granny/wiki/Riesgos-y-deuda-técnica)
+1. [Glosario](https://github.com/Pharsat/Granny/wiki/Glosario)
