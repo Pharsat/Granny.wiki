@@ -59,24 +59,24 @@ Utilice la siguiente tabla de contenidos para navegar por la documentación
    2. Capacidad de pruebas
    2. Gestión de construcción
 1. [Decisiones de Diseño](https://github.com/Pharsat/Granny/wiki/Decisiones-de-Diseño)
-   2. Usar el lector de código de barras phonegap-plugin-barcodescanner
-      3. Problema
-      3. Restricciones
+   1. Usar el lector de código de barras phonegap-plugin-barcodescanner
+      1. Problema
+      2. Restricciones
       3. Supuestos
-      3. Alternativas consideradas
-      3. Decisión
+      4. Alternativas consideradas
+      5. Decisión
    2. Usar la autenticación de google para autenticar a un usuario
-      3. Problema
-      3. Restricciones
+      1. Problema
+      2. Restricciones
       3. Supuestos
-      3. Alternativas consideradas
-      3. Decisión
-   2. Usar la tecnología de mapas de google
-      3. Problema
-      3. Restricciones
+      4. Alternativas consideradas
+      5. Decisión
+   3. Usar la tecnología de mapas de google
+      1. Problema
+      2. Restricciones
       3. Supuestos
-      3. Alternativas consideradas
-      3. Decisión
+      4. Alternativas consideradas
+      5. Decisión
 1. [Requerimientos de Calidad](https://github.com/Pharsat/Granny/wiki/Requerimientos-de-Calidad)
    2. Árbol de Calidad
    2. Escenarios de calidad
