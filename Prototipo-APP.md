@@ -18,3 +18,16 @@
 
 # Agregar Producto: Finalizar ingreso de producto
 [[Prototipo/Agregar Producto Finalizar.png]]
+
+# Buscar producto por Nombre
+[[Prototipo/Buscar Producto por Nombre.png]]
+
+# Buscar producto por código de barras
+[[Prototipo/Buscar Producto por Codigo de Barras.png]]
+
+# Buscar producto por establecimiento comercial
+[[Prototipo/Buscar Producto por Establecimiento Comercial.png]]
+
+# Resultado de la Busqueda
+[[Prototipo/Resultado de busqueda.png]]
+
