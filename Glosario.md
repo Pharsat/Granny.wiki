@@ -1,1 +1,9 @@
-tabla
+
+| Palabra           | Definición|
+| ---               | --- |
+| GTIN              | Es el número mundial de un artículo comercial, el cual es utilizado para identificar de manera única a cualquier producto o ítem sobre el cual existe una necesidad de obtener una información específica y al cual se le debe asignar un precio. |
+| Código de Barras  |  Es un código basado en la representación de un conjunto de líneas paralelas de distinto grosor y espaciado que en su conjunto contienen grandes volúmenes de información |
+| IONIC             | Es el kit de herramientas de interfaz de usuario móvil gratuito y de código abierto para desarrollar aplicaciones multiplataforma de alta calidad para iOS, Android y la Web nativos, todo desde una única base de código. |
+| ARC42             | Es un conjunto de plantillas (Creative-Commons Sharealike) para describir una arquitectura software. En esta línea intenta por un lado, proporcionar una lista de documentos necesarios para describir una aquitectura, y por otro lado proporciona el cómo hacerlo. Así cubren hasta 12 puntos que todo proyecto debería contemplar como son: Definición del objetivo, Stackeholders y requisitos, Estrategia, Descomposición estática del sistema, Despliegue, Calidad, y Riesgos. |
+| Modelo C4         | Significa contexto, contenedores, componentes y código — un conjunto de diagramas jerárquicos que puede utilizar para describir la arquitectura del software en diferentes niveles de zoom, cada uno útil para diferentes audiencias |
+| Teorema CAP               | Es un acrónimo de Consistency, Availability e Partition Tolerance que traducido al español son Consistencia, Disponibilidad y Tolerancia al particionado. Que dice que es imposible para un sistema de computo distribuido garantizar simultáneamente mas de dos caracteristicas de las tres mencionadas |
