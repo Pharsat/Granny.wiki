@@ -82,3 +82,4 @@ Utilice la siguiente tabla de contenidos para navegar por la documentación
    2. Escenarios de calidad
 1. [Riesgos y deuda técnica](https://github.com/Pharsat/Granny/wiki/Riesgos-y-deuda-técnica)
 1. [Glosario](https://github.com/Pharsat/Granny/wiki/Glosario)
+1. [Prototipo](https://github.com/Pharsat/Granny/wiki/17-Prototipo-APP)
