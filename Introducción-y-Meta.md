@@ -1,6 +1,6 @@
 Bienvenido a la wiki de Granny, aquí encontrara todo lo relacionado a el proyecto Granny para su evaluación.
 
-Granny es un aplicación móvil multiplataforma que permite registrar y consultar productos aseo personal y limpieza, alimentos, ropa, etc; de acuerdo a la ubicación y precio con el objetivo de ayudar a los consumidores a encontrar la tienda en la cual se encuentra los artículos con un menor costo.
+Granny es un aplicación móvil multiplataforma que permite registrar y consultar productos de aseo personal y limpieza, alimentos, ropa, etc; de acuerdo a la ubicación y precio con el objetivo de ayudar a los consumidores a encontrar la tienda en la cual se encuentra los artículos con un menor costo.
 
 * La aplicación debería almacenar un número indefinido de productos.
 * La aplicación no contendrá imágenes del producto en cuestión.
