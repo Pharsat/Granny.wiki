@@ -1,1 +1,1 @@
-tabla con dos columnas palabra definición.
+tabla
