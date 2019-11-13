@@ -18,6 +18,7 @@ para construir Granny se requiere de: una app móvil que sirve de interfaz de us
 ## Propósito
 Almacenar los datos de un usuario autenticado y proveer la verificación de autenticación del app movil par el consumo de los apps de registro y consulta.
 ## Interfaces
+[Granny API Security Descriptor](https://grannyapisecurity.azurewebsites.net/swagger/index.html)
 
 | Interface| Descripción|
 | --- | --- |
@@ -32,6 +33,7 @@ Proveer la información de los productos almacenados en la plataforma de las sig
 * El valor mas bajo de un producto en particular y su ubicación.
 * La lista de productos con los valores mas bajos de una ubicación en particular.
 ## Interfaces
+[Granny API Query Descriptor](https://grannyapiquery.azurewebsites.net/swagger/index.html)
 
 | Interface| Descripción|
 | --- | --- |
@@ -42,6 +44,7 @@ Proveer la información de los productos almacenados en la plataforma de las sig
 ## Propósito
 Almacenar la información de los productos que un usuario desea registrar como nuevo valor mínimo de un producto. El sistema debe permitir el registro de cualquier producto con código único facilitado por la lectura del código de barras, único en cada producto.
 ## Interfaces
+[Granny API Register Descriptor](https://grannyapiregister.azurewebsites.net/swagger/index.html)
 
 | Interface| Descripción|
 | --- | --- |
