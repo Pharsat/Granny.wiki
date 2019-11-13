@@ -25,13 +25,13 @@ Utilice la siguiente tabla de contenidos para navegar por la documentación
    1. Sistema General de Caja Blanca
    2. C4 Nivel 3, API Seguridad, Caja negra
       1. Propósito
-      2. Interfaces
+      2. Interfaces [Granny API Security Descriptor](https://grannyapisecurity.azurewebsites.net/swagger/index.html)
    3. C4 Nivel 3, API Consulta, Caja negra
       1. Propósito
-      2. Interfaces
+      2. Interfaces [Granny API Query Descriptor](https://grannyapiquery.azurewebsites.net/swagger/index.html)
    4. C4 Nivel 3, API Registro, Caja negra
       1. Propósito
-      2. Interfaces
+      2. Interfaces [Granny API Register Descriptor](https://grannyapiregister.azurewebsites.net/swagger/index.html)
 1. [Vista de Ejecución](https://github.com/Pharsat/Granny/wiki/Vista-de-Ejecución)
    1. Validación de solicitudes
    2. Consulta de un producto
