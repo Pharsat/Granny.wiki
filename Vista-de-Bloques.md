@@ -21,8 +21,8 @@ Almacenar los datos de un usuario autenticado y proveer la verificación de aute
 
 | Interface| Descripción|
 | --- | --- |
-| REST interface /api/users| Interfaz de usuario, interfaz de centralización de servicios externos |
-|  REST interface /api/security| Contiene todos los métodos para generar  y validar los token de autorización de la plataforma, sirve como puente habilitados de los API de consulta y registro. |
+| REST interface /api/<versión>/users| Interfaz de usuario, interfaz de centralización de servicios externos |
+|  REST interface /api/<versión>/authentication| Contiene todos los métodos para generar  y validar los token de autorización de la plataforma, sirve como puente habilitados de los API de consulta y registro. |
 
 # C4 Nivel 3, API Consulta, Caja negra
 [[images/C4Nivel3-1.png]]
@@ -35,7 +35,7 @@ Proveer la información de los productos almacenados en la plataforma de las sig
 
 | Interface| Descripción|
 | --- | --- |
-| REST interface /api/products| Contiene todos los métodos para consultar |
+| REST interface /api/<versión>/bestprice| Contiene todos los métodos para consultar |
 
 # C4 Nivel 3, API Registro, Caja negra
 [[images/C4Nivel3-3.png]]
@@ -45,4 +45,4 @@ Almacenar la información de los productos que un usuario desea registrar como n
 
 | Interface| Descripción|
 | --- | --- |
-| REST interface /api/products| Contiene todos los métodos para registrar un producto.|
+| REST interface /api/<versión>/price| Contiene todos los métodos para registrar un producto.|
