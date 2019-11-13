@@ -43,3 +43,21 @@ Para registrar la información de productos en Granny el usuario necesita especi
 * Apple maps
 ## Decisión
 Se decide usar la tecnología de mapas de google para identificarlas direcciones obligando al usuario a seleccionar de un combo de búsqueda la ubicación en la que desea registrar el hallazgo de su producto. Esta tecnologia esta disponible para los sistemas operativos requeridos.
+
+# Usar el sistema de autenticación basado en JwtBearer
+## Problema
+Para implementar el aspecto de seguridad transversal entre los API y garantizar que los API no estén fuertemente acoplados se necesita implementar un sistema de autenticación local que no relacione los API y no los obligue a comunicarse.
+## Restricciones
+* El sistema debe ser seguro, no debe permitir consumos externos no autorizados.
+* Las API no deben comunicarse entre ellas para garantizar este aspecto, asegurando su bajo acoplamiento.
+* El sistema de autenticación debe ser ligero, de ser posible no implicar el consumo de repositorios estáticos.
+## Supuestos
+* El sistema sabe que un usuario no es un robot cuando implementa la autenticación de Google previo al registro de un nuevo usuario.
+* Una vez autenticado el sistema no debe depender del sistema de autenticación de Google.
+* Los usuarios tienen una cuenta de Google válida.
+* La autenticación interna es transparente para el usuario.
+## Alternativas consideradas
+* JwtBearer.
+* Autenticación por token.
+## Decisión
+Se decide usar la tecnología de autenticación de JwtBearer basado en la generación de token cifrados ya que implementa todas las necesidades y restricciones requeridas, permite generar un sistema de autenticación transversal entre API que conocen el mismo Secret que es un parámetro de configuración que se implementa en cada API y permite reconocer cada petición y decidir si es una petición segura y autorizada o no.
