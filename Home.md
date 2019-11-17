@@ -1,5 +1,11 @@
 Bienvenido a la wiki de Granny, aquí encontrara todo lo relacionado a el proyecto Granny para su evaluación.
 
+Colaboradores:
+**Cristian Gallego**
+**Alexis Ruano**
+**Oscar Solís**
+**Alexandra Castrillon**
+
 Utilice la siguiente tabla de contenidos para navegar por la documentación
 
 1. [Introducción y Metas](https://github.com/Pharsat/Granny/wiki/Introducción-y-Meta)
