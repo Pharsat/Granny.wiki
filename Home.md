@@ -1,6 +1,7 @@
 Bienvenido a la wiki de Granny, aquí encontrara todo lo relacionado a el proyecto Granny para su evaluación.
 
 Colaboradores:
+
 **Cristian Gallego**
 
 **Alexis Ruano**
