@@ -2,7 +2,8 @@ Bienvenido a la wiki de Granny, aquí encontrara todo lo relacionado a el proyec
 
 # APK Android
 
-Colaboradores:
+
+## Colaboradores:
 
 **Cristian Gallego**
 
