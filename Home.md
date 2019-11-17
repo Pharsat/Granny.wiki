@@ -2,9 +2,13 @@ Bienvenido a la wiki de Granny, aquí encontrara todo lo relacionado a el proyec
 
 Colaboradores:
 **Cristian Gallego**
+
 **Alexis Ruano**
+
 **Oscar Solís**
+
 **Alexandra Castrillon**
+
 
 Utilice la siguiente tabla de contenidos para navegar por la documentación
 
