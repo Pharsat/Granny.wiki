@@ -4,6 +4,7 @@ Bienvenido a la wiki de Granny, aquí encontrara todo lo relacionado a el proyec
 [Granny](https://github.com/Pharsat/Granny/blob/master/Granny.apk)
 
 # Video Funcional
+[Video\Granny_V1.mp4]
 
 ## Colaboradores:
 
