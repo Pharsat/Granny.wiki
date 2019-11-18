@@ -3,7 +3,7 @@ Bienvenido a la wiki de Granny, aquí encontrara todo lo relacionado a el proyec
 # APK Android
 [Granny](https://github.com/Pharsat/Granny/blob/master/Granny.apk)
 
-# Video funcional
+# Video Funcional
 
 ## Colaboradores:
 
